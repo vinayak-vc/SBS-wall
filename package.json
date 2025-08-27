@@ -1,0 +1,19 @@
+{
+  "name": "com.viitorcloud.sbswall",
+  "displayName": "SideBySide",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "author": "Vittorcloud Technologies",
+  "description": "Checkout Readme file.",
+  "dependencies": {},
+  "keywords": [
+    "sidebyside",
+    "sbs",
+    "stereoscopic"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vinayak-vc/SBS-wall.git",
+    "revision": "master"
+  }
+}
